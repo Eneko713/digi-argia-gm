@@ -5,8 +5,8 @@
 
 | | |
 |---|---|
-| **Autor/a** | _Nombre y apellidos_ |
-| **Web publicada** | _https://tuusuario.github.io/instalacion-conectada-tunombre/_ |
+| **Autor/a** | _Eneko Uriarte_ |
+| **Web publicada** | https://eneko713.github.io/digi-argia-gm/ |
 | **Mis tecnologías (Sprint 4)** | _..._ |
 
 ## La nube en mi vida (Sprint 0)
