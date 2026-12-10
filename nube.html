@@ -3,128 +3,193 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Qué es la nube y cómo se relaciona con el proyecto de instalación conectada de Eneko Uriarte.">
-  <title>La nube | Eneko Uriarte · Instalación Conectada</title>
+  <meta name="description" content="La nube explicada con ejemplos eléctricos y los servicios cloud del proyecto ARGIA.">
+  <title>La nube en ARGIA | Instalación Conectada</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
 </head>
 <body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col">
   <header class="bg-slate-900 text-white">
-    <div class="max-w-5xl mx-auto px-4 py-4 flex items-center justify-between">
-      <a href="index.html" class="font-bold text-lg">Eneko Uriarte <span class="text-amber-400">Instalación Conectada</span></a>
-      <nav aria-label="Menú principal" class="flex gap-4 text-sm text-slate-300">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+      <a href="index.html" class="font-bold text-lg">ARGIA <span class="text-amber-400">Instalación Conectada</span></a>
+      <nav aria-label="Menú principal" class="flex flex-wrap gap-x-4 gap-y-2 text-sm text-slate-300">
         <a href="index.html" class="hover:text-white">Inicio</a>
         <a href="nube.html" aria-current="page" class="text-white">La nube</a>
+        <a href="partes.html" class="hover:text-white">Partes</a>
+        <a href="instalacion.html" class="hover:text-white">Instalación conectada</a>
+        <a href="tecnologias.html" class="hover:text-white">Tecnologías</a>
+        <a href="propuesta.html" class="hover:text-white">Propuesta</a>
       </nav>
     </div>
   </header>
 
-  <main class="flex-1 max-w-5xl mx-auto w-full px-4 py-10 md:py-14">
-    <p class="uppercase tracking-widest text-sm font-semibold text-amber-700">Eneko Uriarte · mantenimiento conectado</p>
-    <h1 class="text-3xl md:text-5xl font-bold mt-2">La nube y el mantenimiento conectado</h1>
+  <main class="flex-1 max-w-6xl mx-auto w-full px-4 py-10 md:py-14">
+    <p class="uppercase tracking-widest text-sm font-semibold text-amber-700">Servicios digitales de ARGIA</p>
+    <h1 class="text-3xl md:text-5xl font-bold mt-2">La nube en ARGIA</h1>
     <p class="mt-5 text-lg md:text-xl text-slate-600 max-w-3xl">
-      La nube permite guardar datos y usar programas en servidores conectados a Internet,
-      en vez de depender solo de un ordenador de la oficina.
+      La nube consiste en guardar información y utilizar programas en servidores conectados a Internet.
+      Así, ARGIA puede acceder a servicios desde distintos dispositivos sin tener todos los servidores en la oficina.
     </p>
 
     <section aria-labelledby="analogia-titulo" class="mt-10 bg-white rounded-xl border border-slate-200 p-6 md:p-8">
-      <h2 id="analogia-titulo" class="text-2xl font-bold">Como la red eléctrica</h2>
+      <h2 id="analogia-titulo" class="text-2xl font-bold">La nube se parece a la red eléctrica</h2>
       <p class="mt-3 text-slate-600">
-        En casa no necesitamos tener una central eléctrica: recibimos electricidad de la red
-        cuando la necesitamos y pagamos según la tarifa y el consumo. Con la nube, una empresa
-        tampoco necesita tener todos los servidores en sus propias oficinas: usa recursos
-        informáticos a través de Internet y paga según el servicio contratado.
+        En casa usamos electricidad de la red sin construir una central propia. De forma parecida,
+        una empresa puede utilizar servidores y programas de un proveedor cloud en vez de comprar
+        y mantener todo ese equipo. Se paga según el servicio y el uso, igual que la factura eléctrica
+        depende de la tarifa y del consumo.
       </p>
       <div class="mt-6 grid gap-3 sm:grid-cols-3 text-center">
         <div class="rounded-lg bg-slate-100 p-4">
-          <p class="font-semibold">Red eléctrica</p>
-          <p class="mt-1 text-sm text-slate-600">Suministra energía</p>
+          <p class="font-semibold">Cuadro o sensor del cliente</p>
+          <p class="mt-1 text-sm text-slate-600">El analizador toma lecturas</p>
         </div>
         <div class="rounded-lg bg-amber-100 p-4">
           <p class="font-semibold">Internet y la nube</p>
-          <p class="mt-1 text-sm text-slate-600">Conectan con servidores y programas</p>
+          <p class="mt-1 text-sm text-slate-600">Los datos viajan y se guardan en servidores</p>
         </div>
         <div class="rounded-lg bg-slate-100 p-4">
-          <p class="font-semibold">Eneko Uriarte</p>
-          <p class="mt-1 text-sm text-slate-600">Usa los servicios desde sus dispositivos</p>
+          <p class="font-semibold">Técnico de ARGIA</p>
+          <p class="mt-1 text-sm text-slate-600">Consulta la información desde un dispositivo</p>
         </div>
       </div>
-      <p class="mt-4 text-sm text-slate-500">
-        El parecido sirve para entender la idea; el precio y la forma de uso dependen de cada proveedor.
-      </p>
+      <p class="mt-4 text-sm text-slate-500">Es una comparación para entender la idea: la electricidad y los servicios cloud son cosas distintas.</p>
     </section>
 
     <section aria-labelledby="modelos-titulo" class="mt-10">
-      <h2 id="modelos-titulo" class="text-2xl font-bold">Tres modelos de servicio</h2>
-      <p class="mt-2 text-slate-600">La comparación con una instalación eléctrica ayuda a distinguir qué parte gestiona el proveedor.</p>
+      <h2 id="modelos-titulo" class="text-2xl font-bold">IaaS, PaaS y SaaS</h2>
+      <p class="mt-2 text-slate-600">La diferencia está en cuánto prepara el proveedor y cuánto tiene que gestionar quien usa el servicio.</p>
       <div class="mt-5 grid gap-4 md:grid-cols-3">
         <article class="bg-white rounded-xl border border-slate-200 p-6">
           <p class="text-sm font-bold text-amber-700">IaaS · infraestructura</p>
           <h3 class="mt-2 text-xl font-bold">Te alquilan la acometida y el cuadro</h3>
-          <p class="mt-3 text-slate-600">
-            El proveedor pone la infraestructura informática básica. Eneko configura y mantiene
-            el sistema y los programas que necesita, igual que quien recibe la acometida y realiza
-            el resto de la instalación.
-          </p>
+          <p class="mt-3 text-slate-600">El proveedor alquila recursos informáticos básicos. El cliente instala y mantiene el sistema que necesita.</p>
+          <p class="mt-3 rounded-lg bg-slate-100 p-3 text-sm"><strong>Ejemplo:</strong> alquilar un servidor virtual para guardar una aplicación de lecturas eléctricas y encargarse de configurarlo.</p>
         </article>
         <article class="bg-white rounded-xl border border-slate-200 p-6">
           <p class="text-sm font-bold text-amber-700">PaaS · plataforma</p>
           <h3 class="mt-2 text-xl font-bold">Te dan la instalación con enchufes</h3>
-          <p class="mt-3 text-slate-600">
-            El proveedor prepara el entorno para crear o ejecutar programas. Eneko solo conecta
-            su aplicación, como quien enchufa sus aparatos a una instalación ya preparada.
-          </p>
+          <p class="mt-3 text-slate-600">El proveedor prepara una plataforma para desarrollar o ejecutar una aplicación; el cliente aporta su código.</p>
+          <p class="mt-3 rounded-lg bg-slate-100 p-3 text-sm"><strong>Ejemplo:</strong> publicar una web en una plataforma que administra el alojamiento, mientras ARGIA prepara los archivos de la web.</p>
         </article>
         <article class="bg-white rounded-xl border border-slate-200 p-6">
           <p class="text-sm font-bold text-amber-700">SaaS · software</p>
           <h3 class="mt-2 text-xl font-bold">Usas el servicio con un interruptor</h3>
-          <p class="mt-3 text-slate-600">
-            El proveedor se ocupa del programa y de su funcionamiento. Eneko simplemente lo usa,
-            como al encender la luz con un interruptor. Un ejemplo es rellenar un formulario en línea.
-          </p>
+          <p class="mt-3 text-slate-600">El proveedor mantiene el programa y el usuario lo utiliza desde Internet, normalmente con una cuenta.</p>
+          <p class="mt-3 rounded-lg bg-slate-100 p-3 text-sm"><strong>Ejemplo:</strong> rellenar Google Forms para enviar un parte de intervención sin instalar el programa.</p>
         </article>
       </div>
     </section>
 
     <section aria-labelledby="tipos-titulo" class="mt-10">
-      <h2 id="tipos-titulo" class="text-2xl font-bold">¿Dónde está esa nube?</h2>
+      <h2 id="tipos-titulo" class="text-2xl font-bold">Tipos de nube</h2>
       <div class="mt-5 grid gap-4 md:grid-cols-3">
         <article class="bg-white rounded-xl border border-slate-200 p-6">
           <h3 class="text-xl font-bold">Pública</h3>
-          <p class="mt-2 text-slate-600">Un proveedor ofrece recursos por Internet a distintas organizaciones, con separación entre sus datos.</p>
+          <p class="mt-2 text-slate-600">El proveedor ofrece servicios por Internet a varias organizaciones. Cada cliente utiliza sus propios accesos y espacios de datos.</p>
         </article>
         <article class="bg-white rounded-xl border border-slate-200 p-6">
           <h3 class="text-xl font-bold">Privada</h3>
-          <p class="mt-2 text-slate-600">La infraestructura se reserva para una sola organización, que tiene más control y también más responsabilidades.</p>
+          <p class="mt-2 text-slate-600">La infraestructura cloud se reserva para una sola organización, que asume más responsabilidad sobre su gestión.</p>
         </article>
         <article class="bg-white rounded-xl border border-slate-200 p-6">
           <h3 class="text-xl font-bold">Híbrida</h3>
-          <p class="mt-2 text-slate-600">Combina una nube privada con servicios de nube pública; cada parte se usa según las necesidades.</p>
+          <p class="mt-2 text-slate-600">Combina una nube privada con servicios públicos; la organización decide qué sistemas utiliza en cada entorno.</p>
         </article>
       </div>
     </section>
 
+    <section aria-labelledby="servicios-cloud-titulo" class="mt-10">
+      <h2 id="servicios-cloud-titulo" class="text-2xl font-bold">Servicios cloud de este proyecto</h2>
+      <p class="mt-2 text-slate-600">Los precios y las condiciones pueden cambiar. En el analizador, el coste depende del proveedor y del contrato de ARGIA.</p>
+      <div class="mt-5 overflow-x-auto rounded-xl border border-slate-200 bg-white">
+        <table class="w-full min-w-[850px] text-left text-sm">
+          <thead class="bg-slate-900 text-white">
+            <tr>
+              <th scope="col" class="p-3">Servicio</th>
+              <th scope="col" class="p-3">Para qué lo usamos</th>
+              <th scope="col" class="p-3">Modelo</th>
+              <th scope="col" class="p-3">Precio</th>
+              <th scope="col" class="p-3">¿Qué pasaría si dejara de funcionar?</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200">
+            <tr>
+              <th scope="row" class="p-3 font-semibold">GitHub</th>
+              <td class="p-3">Guardar y compartir el código de la web.</td>
+              <td class="p-3">SaaS</td>
+              <td class="p-3">Tiene uso gratuito y planes de pago.</td>
+              <td class="p-3">Costaría consultar o actualizar el repositorio; una copia local permitiría seguir trabajando temporalmente.</td>
+            </tr>
+            <tr class="bg-slate-50">
+              <th scope="row" class="p-3 font-semibold">GitHub Pages</th>
+              <td class="p-3">Publicar esta web estática en Internet.</td>
+              <td class="p-3">PaaS</td>
+              <td class="p-3">Disponible sin coste para sitios públicos dentro de las condiciones del servicio; hay límites y otras modalidades según el plan.</td>
+              <td class="p-3">La web podría dejar de estar accesible hasta recuperar el servicio o publicarla en otro alojamiento.</td>
+            </tr>
+            <tr>
+              <th scope="row" class="p-3 font-semibold">Codespaces</th>
+              <td class="p-3">Crear un entorno de desarrollo en la nube para editar el proyecto.</td>
+              <td class="p-3">PaaS</td>
+              <td class="p-3">Incluye cuotas según el plan; el uso adicional puede tener coste.</td>
+              <td class="p-3">No se podría usar ese entorno; se podría trabajar desde otro editor si se tiene una copia del proyecto.</td>
+            </tr>
+            <tr class="bg-slate-50">
+              <th scope="row" class="p-3 font-semibold">Copilot</th>
+              <td class="p-3">Ayudar a explicar y escribir código durante el desarrollo.</td>
+              <td class="p-3">SaaS</td>
+              <td class="p-3">Hay modalidades gratuitas y de pago, sujetas a sus condiciones.</td>
+              <td class="p-3">Se perdería la ayuda automática, pero el código guardado seguiría disponible.</td>
+            </tr>
+            <tr>
+              <th scope="row" class="p-3 font-semibold">Google Forms</th>
+              <td class="p-3">Recoger respuestas de ejemplo para partes de intervención.</td>
+              <td class="p-3">SaaS</td>
+              <td class="p-3">Disponible sin coste en cuentas personales; las cuentas de organización pueden depender del plan.</td>
+              <td class="p-3">No se podrían enviar partes mediante ese formulario; habría que usar un formulario alternativo.</td>
+            </tr>
+            <tr class="bg-slate-50">
+              <th scope="row" class="p-3 font-semibold">Google Sheets</th>
+              <td class="p-3">Consultar y organizar respuestas o datos tabulares.</td>
+              <td class="p-3">SaaS</td>
+              <td class="p-3">Disponible sin coste en cuentas personales; las cuentas de organización pueden depender del plan.</td>
+              <td class="p-3">No se podría consultar o actualizar la hoja mientras dure el fallo; conviene conservar copias autorizadas.</td>
+            </tr>
+            <tr>
+              <th scope="row" class="p-3 font-semibold">Plataforma del analizador</th>
+              <td class="p-3">Recibir y consultar las medidas de los cuadros conectados.</td>
+              <td class="p-3">SaaS</td>
+              <td class="p-3">Depende de la plataforma, el proveedor y el contrato; hay que confirmar el precio real con ARGIA.</td>
+              <td class="p-3">No se verían las lecturas en línea durante el fallo; habría que comprobar el equipo y recuperar los datos según el proveedor.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="mt-2 text-sm text-slate-500">En móvil, desliza la tabla horizontalmente para ver todas las columnas.</p>
+    </section>
+
     <section aria-labelledby="balance-titulo" class="mt-10 grid gap-6 md:grid-cols-2">
       <div class="bg-white rounded-xl border border-emerald-200 p-6">
-        <h2 id="balance-titulo" class="text-2xl font-bold text-emerald-800">Ventajas para el proyecto</h2>
+        <h2 id="balance-titulo" class="text-2xl font-bold text-emerald-800">3 ventajas para ARGIA</h2>
         <ul class="mt-4 space-y-3 text-slate-600 list-disc pl-5">
-          <li>Consultar información desde distintos lugares, también cuando el técnico está en un cliente.</li>
-          <li>Empezar sin comprar y mantener servidores propios.</li>
-          <li>Algunos servicios incluyen copias de seguridad automáticas, según su configuración y plan.</li>
+          <li>El equipo puede consultar información desde distintos lugares, también desde la instalación del cliente.</li>
+          <li>No hace falta comprar servidores propios para empezar a usar muchos servicios.</li>
+          <li>Algunos servicios ofrecen copias automáticas, según su configuración; ayudan a recuperar información si algo falla.</li>
         </ul>
       </div>
       <div class="bg-white rounded-xl border border-amber-200 p-6">
-        <h2 class="text-2xl font-bold text-amber-800">Inconvenientes que hay que valorar</h2>
+        <h2 class="text-2xl font-bold text-amber-800">3 inconvenientes para ARGIA</h2>
         <ul class="mt-4 space-y-3 text-slate-600 list-disc pl-5">
-          <li>Si falla Internet, puede ser difícil acceder al servicio desde la oficina o la instalación.</li>
-          <li>El proyecto depende de que el proveedor mantenga el servicio y sus condiciones.</li>
-          <li>Los datos se guardan en sistemas externos: hay que revisar quién accede a ellos y cómo se protegen.</li>
+          <li>Se depende de Internet: si se corta la conexión, puede ser difícil acceder a partes o lecturas.</li>
+          <li>Se depende del proveedor, de que mantenga el servicio y de sus condiciones y precios.</li>
+          <li>Los datos se guardan fuera de la oficina; ARGIA debe controlar accesos, permisos y protección de la información.</li>
         </ul>
       </div>
     </section>
   </main>
 
   <footer class="bg-slate-900 text-slate-400 text-xs text-center py-6 px-4">
-    Eneko Uriarte · Proyecto educativo sobre instalaciones eléctricas conectadas
+    ARGIA Instalaciones Eléctricas S.L. · Empresa ficticia con fines educativos
   </footer>
 </body>
 </html>
