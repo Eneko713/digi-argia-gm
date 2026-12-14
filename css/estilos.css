@@ -26,10 +26,11 @@ body {
   margin: 0;
   background: var(--canvas) !important;
   color: var(--ink) !important;
-  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  font-family: "Segoe UI", Aptos, "Helvetica Neue", Arial, sans-serif;
   font-size: 16px;
-  line-height: 1.68;
+  line-height: 1.7;
   -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
 }
 
 img,
@@ -101,7 +102,9 @@ a {
   flex-wrap: nowrap !important;
   color: #d6dee8 !important;
   font-size: 14px;
-  font-weight: 650;
+  font-family: "Segoe UI", Aptos, "Helvetica Neue", Arial, sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
 }
 
 .menu-principal a {
@@ -167,6 +170,7 @@ h1,
 h2,
 h3 {
   color: var(--navy);
+  font-family: "Segoe UI", Aptos, "Helvetica Neue", Arial, sans-serif;
   letter-spacing: -0.025em;
 }
 
@@ -182,7 +186,7 @@ h2 {
 
 h3 {
   line-height: 1.32;
-  font-weight: 750;
+  font-weight: 700;
 }
 
 main > section.bg-slate-900,
@@ -321,6 +325,7 @@ article.rounded-xl:hover,
 table {
   border-collapse: collapse;
   background: var(--surface);
+  font-variant-numeric: tabular-nums;
 }
 
 thead.bg-slate-900,
