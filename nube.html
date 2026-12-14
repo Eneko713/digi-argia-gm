@@ -40,16 +40,19 @@
         y mantener todo ese equipo. Se paga según el servicio y el uso, igual que la factura eléctrica
         depende de la tarifa y del consumo.
       </p>
-      <div class="mt-6 grid gap-3 sm:grid-cols-3 text-center">
-        <div class="rounded-lg bg-slate-100 p-4">
+      <div class="esquema-nube mt-6 grid gap-3 sm:grid-cols-3 text-center">
+        <div class="esquema-paso rounded-lg bg-slate-100 p-4">
+          <span class="esquema-numero">01</span>
           <p class="font-semibold">Cuadro o sensor del cliente</p>
           <p class="mt-1 text-sm text-slate-600">El analizador toma lecturas</p>
         </div>
-        <div class="rounded-lg bg-amber-100 p-4">
+        <div class="esquema-paso esquema-central rounded-lg bg-amber-100 p-4">
+          <span class="esquema-numero">02</span>
           <p class="font-semibold">Internet y la nube</p>
           <p class="mt-1 text-sm text-slate-600">Los datos viajan y se guardan en servidores</p>
         </div>
-        <div class="rounded-lg bg-slate-100 p-4">
+        <div class="esquema-paso rounded-lg bg-slate-100 p-4">
+          <span class="esquema-numero">03</span>
           <p class="font-semibold">Técnico de ARGIA</p>
           <p class="mt-1 text-sm text-slate-600">Consulta la información desde un dispositivo</p>
         </div>
@@ -60,21 +63,24 @@
     <section aria-labelledby="modelos-titulo" class="mt-10">
       <h2 id="modelos-titulo" class="text-2xl font-bold">IaaS, PaaS y SaaS</h2>
       <p class="mt-2 text-slate-600">La diferencia está en cuánto prepara el proveedor y cuánto tiene que gestionar quien usa el servicio.</p>
-      <div class="mt-5 grid gap-4 md:grid-cols-3">
-        <article class="bg-white rounded-xl border border-slate-200 p-6">
-          <p class="text-sm font-bold text-amber-700">IaaS · infraestructura</p>
+      <div class="nube-modelos mt-5 grid gap-4 md:grid-cols-3">
+        <article class="nube-modelo nube-iaas bg-white rounded-xl border border-slate-200 p-6">
+          <div class="nube-icono" aria-hidden="true">I</div>
+          <p class="nube-etiqueta text-sm font-bold text-amber-700">IaaS · infraestructura</p>
           <h3 class="mt-2 text-xl font-bold">Te alquilan la acometida y el cuadro</h3>
           <p class="mt-3 text-slate-600">El proveedor alquila recursos informáticos básicos. El cliente instala y mantiene el sistema que necesita.</p>
           <p class="mt-3 rounded-lg bg-slate-100 p-3 text-sm"><strong>Ejemplo:</strong> alquilar un servidor virtual para guardar una aplicación de lecturas eléctricas y encargarse de configurarlo.</p>
         </article>
-        <article class="bg-white rounded-xl border border-slate-200 p-6">
-          <p class="text-sm font-bold text-amber-700">PaaS · plataforma</p>
+        <article class="nube-modelo nube-paas bg-white rounded-xl border border-slate-200 p-6">
+          <div class="nube-icono" aria-hidden="true">P</div>
+          <p class="nube-etiqueta text-sm font-bold text-amber-700">PaaS · plataforma</p>
           <h3 class="mt-2 text-xl font-bold">Te dan la instalación con enchufes</h3>
           <p class="mt-3 text-slate-600">El proveedor prepara una plataforma para desarrollar o ejecutar una aplicación; el cliente aporta su código.</p>
           <p class="mt-3 rounded-lg bg-slate-100 p-3 text-sm"><strong>Ejemplo:</strong> publicar una web en una plataforma que administra el alojamiento, mientras ARGIA prepara los archivos de la web.</p>
         </article>
-        <article class="bg-white rounded-xl border border-slate-200 p-6">
-          <p class="text-sm font-bold text-amber-700">SaaS · software</p>
+        <article class="nube-modelo nube-saas bg-white rounded-xl border border-slate-200 p-6">
+          <div class="nube-icono" aria-hidden="true">S</div>
+          <p class="nube-etiqueta text-sm font-bold text-amber-700">SaaS · software</p>
           <h3 class="mt-2 text-xl font-bold">Usas el servicio con un interruptor</h3>
           <p class="mt-3 text-slate-600">El proveedor mantiene el programa y el usuario lo utiliza desde Internet, normalmente con una cuenta.</p>
           <p class="mt-3 rounded-lg bg-slate-100 p-3 text-sm"><strong>Ejemplo:</strong> rellenar Google Forms para enviar un parte de intervención sin instalar el programa.</p>
@@ -84,16 +90,19 @@
 
     <section aria-labelledby="tipos-titulo" class="mt-10">
       <h2 id="tipos-titulo" class="text-2xl font-bold">Tipos de nube</h2>
-      <div class="mt-5 grid gap-4 md:grid-cols-3">
-        <article class="bg-white rounded-xl border border-slate-200 p-6">
+      <div class="tipos-nube mt-5 grid gap-4 md:grid-cols-3">
+        <article class="tipo-nube tipo-publica bg-white rounded-xl border border-slate-200 p-6">
+          <span class="tipo-badge">Accesible</span>
           <h3 class="text-xl font-bold">Pública</h3>
           <p class="mt-2 text-slate-600">El proveedor ofrece servicios por Internet a varias organizaciones. Cada cliente utiliza sus propios accesos y espacios de datos.</p>
         </article>
-        <article class="bg-white rounded-xl border border-slate-200 p-6">
+        <article class="tipo-nube tipo-privada bg-white rounded-xl border border-slate-200 p-6">
+          <span class="tipo-badge">Exclusiva</span>
           <h3 class="text-xl font-bold">Privada</h3>
           <p class="mt-2 text-slate-600">La infraestructura cloud se reserva para una sola organización, que asume más responsabilidad sobre su gestión.</p>
         </article>
-        <article class="bg-white rounded-xl border border-slate-200 p-6">
+        <article class="tipo-nube tipo-hibrida bg-white rounded-xl border border-slate-200 p-6">
+          <span class="tipo-badge">Combinada</span>
           <h3 class="text-xl font-bold">Híbrida</h3>
           <p class="mt-2 text-slate-600">Combina una nube privada con servicios públicos; la organización decide qué sistemas utiliza en cada entorno.</p>
         </article>
@@ -103,7 +112,7 @@
     <section aria-labelledby="servicios-cloud-titulo" class="mt-10">
       <h2 id="servicios-cloud-titulo" class="text-2xl font-bold">Servicios cloud de este proyecto</h2>
       <p class="mt-2 text-slate-600">Los precios y las condiciones pueden cambiar. En el analizador, el coste depende del proveedor y del contrato de ARGIA.</p>
-      <div class="mt-5 overflow-x-auto rounded-xl border border-slate-200 bg-white">
+      <div class="tabla-nube mt-5 overflow-x-auto rounded-xl border border-slate-200 bg-white">
         <table class="w-full min-w-[850px] text-left text-sm">
           <thead class="bg-slate-900 text-white">
             <tr>
