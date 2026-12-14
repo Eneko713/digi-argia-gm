@@ -5,12 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Propuesta | ARGIA Instalación Conectada</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col">
-  <header class="bg-slate-900 text-white">
-    <div class="max-w-6xl mx-auto px-4 py-4 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-      <a href="index.html" class="font-bold text-lg">ARGIA <span class="text-amber-400">Instalación Conectada</span></a>
-      <nav aria-label="Menú principal" class="flex flex-wrap gap-x-4 gap-y-2 text-sm text-slate-300">
+  <header class="cabecera">
+    <div class="cabecera-contenido">
+      <a href="index.html" class="marca">ARGIA <span>Instalación Conectada</span></a>
+      <button class="boton-menu" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">☰</button>
+      <nav id="menu-principal" class="menu-principal" aria-label="Menú principal">
         <a href="index.html" class="hover:text-white">Inicio</a>
         <a href="nube.html" class="hover:text-white">La nube</a>
         <a href="partes.html" class="hover:text-white">Partes</a>
@@ -24,6 +26,7 @@
     <h1 class="text-3xl md:text-4xl font-bold">Propuesta para ARGIA</h1>
     <p class="mt-3 text-slate-600">Página en construcción.</p>
   </main>
-  <footer class="bg-slate-900 text-slate-400 text-xs text-center py-6 px-4">ARGIA Instalaciones Eléctricas S.L. · Empresa ficticia con fines educativos</footer>
+  <footer class="pie text-slate-400 text-xs text-center py-6 px-4">ARGIA Instalaciones Eléctricas S.L. · Empresa ficticia con fines educativos</footer>
+  <script src="js/menu.js"></script>
 </body>
 </html>
