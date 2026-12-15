@@ -10,6 +10,8 @@
   --line: #dde3e9;
   --green: #287d5d;
   --red: #b94a48;
+  --fuente-texto: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --fuente-titulos: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
 * {
@@ -26,9 +28,9 @@ body {
   margin: 0;
   background: var(--canvas) !important;
   color: var(--ink) !important;
-  font-family: "Segoe UI", Aptos, "Helvetica Neue", Arial, sans-serif;
-  font-size: 16px;
-  line-height: 1.7;
+  font-family: var(--fuente-texto);
+  font-size: 17px;
+  line-height: 1.65;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
@@ -102,7 +104,7 @@ a {
   flex-wrap: nowrap !important;
   color: #d6dee8 !important;
   font-size: 14px;
-  font-family: "Segoe UI", Aptos, "Helvetica Neue", Arial, sans-serif;
+  font-family: var(--fuente-texto);
   font-weight: 600;
   letter-spacing: 0.01em;
 }
@@ -170,23 +172,23 @@ h1,
 h2,
 h3 {
   color: var(--navy);
-  font-family: "Segoe UI", Aptos, "Helvetica Neue", Arial, sans-serif;
-  letter-spacing: -0.025em;
+  font-family: var(--fuente-titulos);
+  letter-spacing: -0.035em;
 }
 
 h1 {
   line-height: 1.08;
-  font-weight: 800;
+  font-weight: 750;
 }
 
 h2 {
   line-height: 1.2;
-  font-weight: 800;
+  font-weight: 750;
 }
 
 h3 {
   line-height: 1.32;
-  font-weight: 700;
+  font-weight: 650;
 }
 
 main > section.bg-slate-900,
